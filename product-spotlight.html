@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="product-spotlight.css">
+        <title>Product Spotlight</title>
+    </head>
+    <body>
+        <h1 id="product-name">Video Game Console</h1>
+        
+        <div class="product-container">
+            <img src="./console.jpg" alt="A photo of the product" width="500"/>
+            <button id="add-to-cart-btn">
+                <svg class="cart-icon" viewBox="0 0 24 24">
+                    <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                </svg>
+                <span id="btn-text">Add to Cart</span>
+            </button>
+        </div>
+        
+        <h2 id="product-features" class="collapsible">Product Features</h2>
+        <ul id="features-list">
+            <li>Comes with over 100 games pre-installed</li>
+            <li>Networking: Wifi/Bluetooth support</li>
+            <li>Runs Arch Linux as the main Operating System</li>
+            <li>Retro games collection included</li>
+        </ul>
+        
+        <h2 id="helpful-resources">Helpful Resources</h2>
+        <ul>
+            <li><a href="#">List of games included</a></li>
+            <li><a href="#">How to install new games</a></li>
+            <li><a href="#">System requirements guide</a></li>
+            <li><a href="#">Online User Manual</a></li>
+        </ul>
+        
+        <section>
+            <input type="text" name="fullname" class="text-input" placeholder="Enter your full name">
+            <input type="email" name="email" class="text-input" placeholder="Enter your email address">
+            <input type="number" name="quantity" class="text-input" placeholder="Enter quantity" min="1" max="10">
+            <input id="btn-submit" type="submit" name="submit" value="Place Order">
+        </section>
+        
+        <footer>
+            <p>Mohamed Wassim Haimoudi 2025</p>
+        </footer>
+
+        <script src="product-spotlight.js">
+        </script>
+    </body>
+</html>
